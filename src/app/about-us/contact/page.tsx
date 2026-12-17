@@ -22,7 +22,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold mb-1">Email Us</h3>
-                  <p className="text-gray-400">General Inquiries: portstraitwatch@info.com</p>
+                  <p className="text-gray-400">General Inquiries: contact@portstraitwatch.invalid</p>
                   <p className="text-gray-400">Data Support: data@portstraitwatch.org</p>
                 </div>
               </div>
