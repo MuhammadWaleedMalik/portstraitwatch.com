@@ -17,7 +17,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Portstraitwatch",
+  icons: {"icon":"/portstraitwatch.ico"},
+
+  title: "portstraitwatch",
   description: "Port and Trade Monitoring",
 };
 
